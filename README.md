@@ -8,6 +8,7 @@ Unmark: we erase stuff that big corpos won't.
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/EmreO33/unmark/build.yml)](https://github.com/EmreO33/unmark/actions)
+[![F-Droid](https://img.shields.io/f-droid/v/com.unmark.app)](https://f-droid.org/packages/com.unmark.app/)
 
 ## About
 
@@ -38,8 +39,11 @@ Generative AI is the big bullet point here to shit on, on this repo. I will veri
 
 ### F-Droid
 
-Not yet submitted/published. Metadata and submission steps are prepared in
-[`fdroid/`](fdroid/SUBMITTING.md). This section will get a real badge and link once it's live there.
+<a href="https://f-droid.org/packages/com.unmark.app/"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="60"></a>
+
+Available on [F-Droid](https://f-droid.org/packages/com.unmark.app/). New tagged releases are
+picked up and built automatically, no manual submission needed per version. See
+[`fdroid/`](fdroid/SUBMITTING.md) for how the submission itself was set up.
 
 ### Manual APK
 
@@ -127,7 +131,7 @@ or own is your call to make. Unmark doesn't circumvent any copy protection or DR
 Due to the nature of it being FOSS, I didn't release it on Google Play *yet*. Even if I do, I promise to not add, Ads or Trackers. 
 
 **Is it on F-Droid yet?**
-Not yet, a submission is in review. See [Installation → F-Droid](#f-droid) for the current status.
+Yes. See [Installation → F-Droid](#f-droid).
 
 **Does it need internet access?**
 No, and it can't ask for it: Unmark has no network permission at all. Every step, picking a photo,
