@@ -1,0 +1,1 @@
+Much better erasing: erased areas now continue the surrounding edges and texture (patch-based inpainting) instead of blurring, small marks are processed at full resolution, and watermark edge halos are covered.
